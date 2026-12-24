@@ -10,7 +10,7 @@
 // ============================================
 
 const ACHADINHOS = {
-  planilha_configuracoes: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQH064NRkyljyAKXMj4N1JYVvzXSLNMsWN_ctB-L3kWxu_7ouuwDbOPXxeaPXx0VmpIdZsot2ZCda_8/pub?gid=480609827&single=true&output=csv",
-  planilha_catalogo: "https://docs.google.com/spreadsheets/d/e/2PACX-1vQH064NRkyljyAKXMj4N1JYVvzXSLNMsWN_ctB-L3kWxu_7ouuwDbOPXxeaPXx0VmpIdZsot2ZCda_8/pub?gid=952991100&single=true&output=csv",
+  planilha_configuracoes: "https://docs.google.com/spreadsheets/d/e/2PACX-1vT9k2mAAN42Ym8x4ztkzAIgDyzefK4F2exSU4gPi_trol7P-WP2eF95YklV_kTpeOn4DJ0gN0NI6nM7/pub?gid=480609827&single=true&output=csv",
+  planilha_catalogo: "https://docs.google.com/spreadsheets/d/e/2PACX-1vT9k2mAAN42Ym8x4ztkzAIgDyzefK4F2exSU4gPi_trol7P-WP2eF95YklV_kTpeOn4DJ0gN0NI6nM7/pub?gid=952991100&single=true&output=csv",
   registrar_cliques: "https://script.google.com/macros/s/AKfycbyLjLrtrWAJcsyEGwqvt1dz7rXhMafY03qjBDQv6Zk4eTid2o88td0fT5y3kgYCgJnkSw/exec",
 };
