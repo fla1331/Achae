@@ -1333,6 +1333,46 @@
     }
   .header-logo span { display: none !important; }
 .footer-name { display: none !important; }
+  /* AchaÊ: mascote centralizado maior, busca embaixo */
+  .header-inner {
+    position: relative;
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    padding: 10px 20px 16px;
+    gap: 18px;
+  }
+  .header-logo { justify-content: center; }
+  .header-logo img {
+    height: 96px;
+    max-height: 96px;
+    max-width: 240px;
+    border-radius: 0;
+  }
+  .search-bar {
+    display: block;
+    width: 100%;
+    max-width: 440px;
+    flex: none;
+  }
+  .search-bar input { padding: 8px 32px 8px 42px; }
+  .search-bar svg { left: 16px; width: 16px; height: 16px; }
+  .header-actions {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+  }
+  .search-toggle { display: none !important; }
+  @media (max-width: 768px) {
+    .header-inner { padding: 8px 16px 14px !important; gap: 16px !important; }
+    .header-logo img {
+      height: 104px;
+      max-height: 104px !important;
+      max-width: 240px !important;
+    }
+    .search-bar { width: 88%; max-width: 88%; }
+    .header-actions { top: 10px; right: 10px; }
+  }
 </style>
 </head>
 
